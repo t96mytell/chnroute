@@ -615,6 +615,7 @@
     "businessinsider.com";
     "businesstoday.com.tw";
     "busu.org";
+    "buygpt.pro";
     "buzzorange.com";
     "buzzsprout.com";
     "bvpn.com";
@@ -859,6 +860,7 @@
     "codeskulptor.org";
     "cofacts.tw";
     "coffeemanga.to";
+    "cohere.com";
     "coinbase.com";
     "coinbene.com";
     "coinex.com";
@@ -4505,4 +4507,4 @@
 /ip dns cache flush
 
 # Log completion
-/log info "GFW domain list updated with 4489 domains"
+/log info "GFW domain list updated with 4491 domains"
