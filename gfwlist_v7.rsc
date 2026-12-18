@@ -2570,6 +2570,7 @@
     "mobatek.net";
     "mobile01.com";
     "mobileways.de";
+    "mobilism.org";
     "moby.to";
     "mod.io";
     "modernchinastudies.org";
@@ -4507,4 +4508,4 @@
 /ip dns cache flush
 
 # Log completion
-/log info "GFW domain list updated with 4491 domains"
+/log info "GFW domain list updated with 4492 domains"
